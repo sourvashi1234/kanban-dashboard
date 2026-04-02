@@ -13,4 +13,4 @@
 - JavaScript
 
 ## 🔗 Live Demo
-(Will add after deploy)
+kanban-dashboard-sourvashi.netlify.app
